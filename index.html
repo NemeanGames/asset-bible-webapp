@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Asset Bible Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar" role="banner">
+    <div class="brand">
+      <div class="brand__title">Asset Bible</div>
+      <div class="brand__subtitle">Scene → Pack → Asset mapping</div>
+    </div>
+
+    <div class="topbar__actions">
+      <button id="btnExport" class="btn btn--ghost" type="button">Export JSON</button>
+      <label class="btn btn--ghost" for="fileImport">Import JSON</label>
+      <input id="fileImport" class="sr-only" type="file" accept="application/json" />
+      <button id="btnReset" class="btn btn--ghost" type="button">Reset</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Scenes">
+      <div class="sidebar__header">
+        <h2 class="h2">Scenes</h2>
+        <div class="small" id="sceneCount"></div>
+      </div>
+
+      <div class="sidebar__filters">
+        <label class="field">
+          <span class="field__label">Search scenes</span>
+          <input id="sceneSearch" class="input" type="search" placeholder="Bridge, forest, transport…" autocomplete="off" />
+        </label>
+      </div>
+
+      <nav id="sceneList" class="scene-list" aria-label="Scene list"></nav>
+    </aside>
+
+    <main id="main" class="main" role="main">
+      <div class="main__header">
+        <h1 class="h1" id="activeSceneTitle">All assets</h1>
+        <div class="small" id="activeSceneMeta"></div>
+      </div>
+
+      <section class="panel" aria-label="Filters">
+        <div class="filter-row">
+          <label class="field">
+            <span class="field__label">Search assets</span>
+            <input id="assetSearch" class="input" type="search" placeholder="helmet, console, door…" autocomplete="off" />
+          </label>
+
+          <label class="field">
+            <span class="field__label">Pack</span>
+            <select id="packFilter" class="input"></select>
+          </label>
+
+          <label class="field">
+            <span class="field__label">Category</span>
+            <select id="categoryFilter" class="input"></select>
+          </label>
+
+          <label class="field">
+            <span class="field__label">Priority</span>
+            <select id="priorityFilter" class="input"></select>
+          </label>
+        </div>
+
+        <div class="tag-row" aria-label="Tag filters">
+          <div class="small">Tags</div>
+          <div id="tagChips" class="chips" role="list"></div>
+        </div>
+      </section>
+
+      <section class="panel" aria-label="Results">
+        <div class="results-bar">
+          <div class="small" id="resultMeta"></div>
+          <div class="small" id="dataMeta"></div>
+        </div>
+        <div id="assetGrid" class="grid" aria-live="polite"></div>
+      </section>
+
+      <footer class="footer">
+        <div class="small">
+          Local-first. Data is stored in your browser after import. Export to share.
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

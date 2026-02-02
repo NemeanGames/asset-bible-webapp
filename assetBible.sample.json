@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "name": "CoreSec Asset Bible (Episode 1 seed)",
+    "updated": "2026-02-01",
+    "source": "Episode1_lost_patrol.pdf (scene headings extracted)",
+    "owner": "NemeanGames",
+    "notes": "Seed mapping for Episode 1; import your real bible once asset audit is done."
+  },
+  "scenes": [
+    {
+      "id": "E01_S01",
+      "name": "EXT. SPACE \u2013 AXIES SYSTEM",
+      "beat": "Continuous",
+      "notes": "SCENE 1 \u2013 EXT. SPACE \u2013 AXIES SYSTEM \u2013"
+    },
+    {
+      "id": "E01_S02",
+      "name": "INT. COMMAND ROOM \u2013 0700 HOURS",
+      "beat": "A briefing chamber. Four troopers \u2014 RAY , KALEB , MIKE ,",
+      "notes": "SCENE 2 \u2013 INT. COMMAND ROOM \u2013 0700 HOURS"
+    },
+    {
+      "id": "E01_S03",
+      "name": "EXT. SPACE / PLANET ATMOSPHERE",
+      "beat": "Drop Sequence",
+      "notes": "SCENE 3 \u2013 EXT. SPACE / PLANET ATMOSPHERE \u2013"
+    },
+    {
+      "id": "E01_S04",
+      "name": "EXT. AXIES PRIME \u2013 FOREST \u2013 LATER",
+      "beat": "Echo Squad exits the transport. The planet is lush, stable,",
+      "notes": "SCENE 4 \u2013 EXT. AXIES PRIME \u2013 FOREST \u2013 LATER"
+    },
+    {
+      "id": "E01_S05",
+      "name": "INT. U.N.S. OBSIDIAN CROWN \u2013 DEEP",
+      "beat": "Comms Bay",
+      "notes": "SCENE 5 \u2013 INT. U.N.S. OBSIDIAN CROWN \u2013 DEEP"
+    },
+    {
+      "id": "E01_S06",
+      "name": "EXT. AXIES PRIME \u2013 FOREST /",
+      "beat": "Transport Site \u2013 Later",
+      "notes": "SCENE 6 \u2013 EXT. AXIES PRIME \u2013 FOREST /"
+    },
+    {
+      "id": "E01_S07",
+      "name": "INT. TRANSPORT \u2013 CONTINUOUS",
+      "beat": "Red emergency lights activate.",
+      "notes": "SCENE 7 \u2013 INT. TRANSPORT \u2013 CONTINUOUS"
+    },
+    {
+      "id": "E01_S08",
+      "name": "EXT. FOREST CLEARING \u2013 CONTINUOUS",
+      "beat": "The squad spre ds out, defensive positions.",
+      "notes": "SCENE 8 \u2013 EXT. FOREST CLEARING \u2013 CONTINUOUS"
+    }
+  ],
+  "assets": [
+    {
+      "sceneId": "E01_S01",
+      "name": "U.N.S. Obsidian Crown exterior silhouette",
+      "pack": "POLYGON - Sci-Fi Space",
+      "category": "Set",
+      "priority": "P1",
+      "tags": [
+        "ship",
+        "exterior",
+        "space"
+      ],
+      "notes": "Wide establishing; keep detail low, silhouette readable."
+    },
+    {
+      "sceneId": "E01_S01",
+      "name": "Starfield + planet backdrop plates",
+      "pack": "CoreSec Plates",
+      "category": "VFX",
+      "priority": "P2",
+      "tags": [
+        "space",
+        "plate"
+      ],
+      "notes": "Placeholder plates for comp; avoid full sim early."
+    },
+    {
+      "sceneId": "E01_S02",
+      "name": "Command room briefing set",
+      "pack": "POLYGON - Sci-Fi Horror",
+      "category": "Set",
+      "priority": "P1",
+      "tags": [
+        "briefing",
+        "command",
+        "interior"
+      ],
+      "notes": "Table, floor, walls. Build as modular kitbash room."
+    },
+    {
+      "sceneId": "E01_S02",
+      "name": "Tactical display wall / holo screen",
+      "pack": "POLYGON - Sci-Fi Horror",
+      "category": "Props",
+      "priority": "P1",
+      "tags": [
+        "briefing",
+        "ui",
+        "display"
+      ],
+      "notes": "Hero prop; drives story beats."
+    },
+    {
+      "sceneId": "E01_S02",
+      "name": "Officer props for set dressing",
+      "pack": "POLYGON - Sci-Fi Space",
+      "category": "Props",
+      "priority": "P2",
+      "tags": [
+        "set-dressing"
+      ],
+      "notes": "Cups, tablets, cables; keep subtle."
+    },
+    {
+      "sceneId": "E01_S03",
+      "name": "Dropship cockpit shell (interior)",
+      "pack": "POLYGON - Sci-Fi Space",
+      "category": "Set",
+      "priority": "P1",
+      "tags": [
+        "dropship",
+        "cockpit"
+      ],
+      "notes": "For turbulence inserts; reuse across shots."
+    },
+    {
+      "sceneId": "E01_S03",
+      "name": "Seat harness / straps",
+      "pack": "POLYGON - Sci-Fi Space",
+      "category": "Props",
+      "priority": "P2",
+      "tags": [
+        "dropship",
+        "detail"
+      ],
+      "notes": "Small motion-selling details."
+    },
+    {
+      "sceneId": "E01_S03",
+      "name": "Red warning lights / indicators",
+      "pack": "POLYGON - Sci-Fi Horror",
+      "category": "Lighting",
+      "priority": "P2",
+      "tags": [
+        "warning",
+        "red"
+      ],
+      "notes": "Use for intensity spike beats."
+    },
+    {
+      "sceneId": "E01_S04",
+      "name": "Axies Prime forest biome base kit",
+      "pack": "POLYGON - Tropical Jungle",
+      "category": "Environment",
+      "priority": "P1",
+      "tags": [
+        "forest",
+        "biome"
+      ],
+      "notes": "Master forest set; redress per shot."
+    },
+    {
+      "sceneId": "E01_S04",
+      "name": "Stone wall segment (anomaly)",
+      "pack": "POLYGON - Sci-Fi Worlds",
+      "category": "Set",
+      "priority": "P1",
+      "tags": [
+        "anomaly",
+        "structure",
+        "wall"
+      ],
+      "notes": "Sparse man-made geometry makes it feel wrong."
+    },
+    {
+      "sceneId": "E01_S04",
+      "name": "Campfire prop + small human trace",
+      "pack": "POLYGON - Tropical Jungle",
+      "category": "Props",
+      "priority": "P2",
+      "tags": [
+        "campfire",
+        "story"
+      ],
+      "notes": "Signals prior presence without exposition."
+    },
+    {
+      "sceneId": "E01_S05",
+      "name": "Comms bay racks + terminals",
+      "pack": "POLYGON - Sci-Fi Horror",
+      "category": "Set",
+      "priority": "P1",
+      "tags": [
+        "comms",
+        "interior"
+      ],
+      "notes": "Build as 2 walls + center console for coverage."
+    },
+    {
+      "sceneId": "E01_S05",
+      "name": "Antenna/jamming readout props",
+      "pack": "POLYGON - Sci-Fi Horror",
+      "category": "Props",
+      "priority": "P1",
+      "tags": [
+        "comms",
+        "jamming",
+        "ui"
+      ],
+      "notes": "Hero UI moment: 'external jamming source detected'."
+    },
+    {
+      "sceneId": "E01_S06",
+      "name": "Transport site exterior shell",
+      "pack": "POLYGON - Sci-Fi Space",
+      "category": "Set",
+      "priority": "P1",
+      "tags": [
+        "transport",
+        "wreck",
+        "exterior"
+      ],
+      "notes": "Exterior approach; add debris field."
+    },
+    {
+      "sceneId": "E01_S06",
+      "name": "Debris scatter kit",
+      "pack": "POLYGON - Sci-Fi Horror",
+      "category": "Props",
+      "priority": "P2",
+      "tags": [
+        "debris",
+        "kitbash"
+      ],
+      "notes": "Use as kitbash filler for crash site readability."
+    },
+    {
+      "sceneId": "E01_S07",
+      "name": "Transport interior (base)",
+      "pack": "POLYGON - Sci-Fi Space",
+      "category": "Set",
+      "priority": "P1",
+      "tags": [
+        "transport",
+        "interior"
+      ],
+      "notes": "Base interior; duplicate into wrecked variant."
+    },
+    {
+      "sceneId": "E01_S07",
+      "name": "Damage decals (scratches / claw marks)",
+      "pack": "POLYGON - Sci-Fi Horror",
+      "category": "Decals",
+      "priority": "P1",
+      "tags": [
+        "damage",
+        "claw-marks"
+      ],
+      "notes": "Hero detail: cockpit glass scratches; wall gouges."
+    },
+    {
+      "sceneId": "E01_S07",
+      "name": "Emergency red light fixtures",
+      "pack": "POLYGON - Sci-Fi Horror",
+      "category": "Lighting",
+      "priority": "P2",
+      "tags": [
+        "emergency",
+        "red"
+      ],
+      "notes": "Keep controlled; avoid bloom soup."
+    },
+    {
+      "sceneId": "E01_S07",
+      "name": "Smoke + dust FX placeholder",
+      "pack": "CoreSec FX",
+      "category": "FX",
+      "priority": "P2",
+      "tags": [
+        "smoke",
+        "dust",
+        "fx"
+      ],
+      "notes": "Placeholder slot for simple sprite/volumetric."
+    },
+    {
+      "sceneId": "E01_S08",
+      "name": "Forest clearing set (wide)",
+      "pack": "POLYGON - Tropical Jungle",
+      "category": "Environment",
+      "priority": "P1",
+      "tags": [
+        "forest",
+        "clearing"
+      ],
+      "notes": "Open space for tower reveal staging."
+    },
+    {
+      "sceneId": "E01_S08",
+      "name": "Tower silhouette kit",
+      "pack": "POLYGON - Sci-Fi Worlds",
+      "category": "Set",
+      "priority": "P1",
+      "tags": [
+        "tower",
+        "reveal",
+        "silhouette"
+      ],
+      "notes": "Fog + silhouette; minimal detail until later."
+    },
+    {
+      "sceneId": "E01_S08",
+      "name": "Unknown soldier visor helmets",
+      "pack": "Sidekick - Sci-Fi (placeholder)",
+      "category": "Characters",
+      "priority": "P1",
+      "tags": [
+        "visor",
+        "helmet",
+        "unknown-faction"
+      ],
+      "notes": "Use emissive visor to differentiate faction quickly."
+    },
+    {
+      "sceneId": "E01_S08",
+      "name": "EMP pulse FX placeholder",
+      "pack": "CoreSec FX",
+      "category": "FX",
+      "priority": "P2",
+      "tags": [
+        "emp",
+        "fx"
+      ],
+      "notes": "Simple radial flash + camera shake placeholder."
+    }
+  ]
+}
